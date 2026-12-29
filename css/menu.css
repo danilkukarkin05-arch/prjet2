@@ -1,0 +1,329 @@
+/* Выделение текста мышкой в стиле сайта */
+::selection {
+  background-color: brown;
+  color: #ffffff;
+}
+
+/* Основной контейнер меню в стиле вашей шапки */
+.tavern-menu {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border: 2px solid black;
+  border-radius: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: #1a1a1a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовок (шрифт Oswald, как для заголовков) */
+.tavern-menu__title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 34px;
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+}
+
+.tavern-menu__title::first-letter {
+  font-size: 52px;
+  color: brown;
+  font-weight: bold;
+}
+
+/* Секретная ссылка в символе черепа */
+.tavern-menu__secret {
+  display: inline-block;
+  color: brown;
+  cursor: pointer;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.tavern-menu__secret::after {
+  content: " ☠";
+}
+
+.tavern-menu__secret:hover,
+.tavern-menu__secret:focus {
+  color: #000000;
+  transform: scale(1.25) rotate(12deg);
+  outline: none;
+}
+
+/* Список блюд (Flexbox + Box-model) */
+.dish-list {
+  border: 2px solid black;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 26px;
+}
+
+.dish-list__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #d4c8ca;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Значок перед каждым блюдом */
+.dish-list__name::before {
+  content: "🍖 ";
+  margin-right: 6px;
+}
+
+/* Эффект «зебры» для чётных строк */
+.dish-list__item:nth-child(even) {
+  background-color: #f9f4f5;
+}
+
+/* Первое блюдо — блюдо дня */
+.dish-list__item:first-child {
+  background-color: #f2e1e2;
+  color: brown;
+  font-weight: 700;
+}
+
+.dish-list__item:first-child .dish-list__name::before {
+  content: "🔥 ";
+}
+
+/* Убираем нижнюю границу у последнего элемента */
+.dish-list__item:last-child {
+  border-bottom: none;
+}
+
+/* Подсветка строки при наведении */
+.dish-list__item:hover {
+  background-color: #ebd5d7;
+  cursor: pointer;
+}
+
+.dish-list__price {
+  font-family: 'Oswald', sans-serif;
+  font-size: 19px;
+  font-weight: bold;
+  color: brown;
+  white-space: nowrap;
+  margin-left: 16px;
+}
+
+/* Ссылка «Забронировать стол» */
+.booking {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.booking__link {
+  display: inline-block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: brown;
+  border-bottom: 2px dashed brown;
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.booking__link:hover {
+  color: #000000;
+  border-bottom: 2px solid #000000;
+}
+
+.booking__link:focus {
+  outline: 2px solid brown;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* Форма подписки */
+.subscribe-form {
+  background-color: #f9f4f5;
+  padding: 22px;
+  border: 2px solid black;
+  border-radius: 14px;
+}
+
+.subscribe-form__heading {
+  font-family: 'Oswald', sans-serif;
+  font-size: 22px;
+  margin-bottom: 14px;
+  color: #1a1a1a;
+}
+
+.subscribe-form__controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.subscribe-form__input {
+  flex: 1;
+  padding: 10px 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: 2px solid black;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+/* Бонус: серый placeholder */
+.subscribe-form__input::placeholder {
+  color: #888888;
+}
+
+/* Состояние фокуса у поля */
+.subscribe-form__input:focus {
+  border-color: brown;
+}
+
+/* Кнопка подписки в стиле вашей шапки */
+.subscribe-form__button {
+  padding: 10px 20px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: brown;
+  color: #ffffff;
+  border: 2px solid black;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.subscribe-form__button:hover {
+  background-color: #7a1c1c;
+}
+
+/* Бонус: чекбокс и состояние :checked */
+.subscribe-form__checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #555555;
+  cursor: pointer;
+}
+
+.subscribe-form__checkbox {
+  accent-color: brown;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.subscribe-form__checkbox:checked + .subscribe-form__checkbox-text {
+  color: brown;
+  font-weight: bold;
+}
+
+/* Всплывающее окошко с положительным ответом */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 400px;
+  padding: 16px 20px;
+  background-color: brown;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid black;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+
+.toast--visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.toast__close {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+  transition: opacity 0.2s ease;
+}
+
+.toast__close:hover {
+  opacity: 0.75;
+}
+
+/* Пиратский скример */
+.screamer {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background-color: #000000;
+  color: #ffffff;
+  cursor: pointer;
+  user-select: none;
+}
+
+.screamer--active {
+  display: flex;
+  animation: screamerFlash 0.16s infinite alternate;
+}
+
+.screamer__skull {
+  font-size: 160px;
+  line-height: 1;
+  margin-bottom: 20px;
+  animation: screamerShake 0.08s infinite;
+}
+
+.screamer__text {
+  font-family: 'Oswald', sans-serif;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #ffd166;
+  text-shadow: 0 0 18px #ff0000;
+  margin-bottom: 14px;
+}
+
+.screamer__hint {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #cccccc;
+}
+
+@keyframes screamerShake {
+  0% { transform: translate(-8px, -6px) rotate(-4deg) scale(1.05); }
+  25% { transform: translate(8px, 6px) rotate(4deg) scale(1.1); }
+  50% { transform: translate(-6px, 8px) rotate(-3deg) scale(1.05); }
+  75% { transform: translate(6px, -8px) rotate(3deg) scale(1.12); }
+  100% { transform: translate(0, 0) rotate(0deg) scale(1.05); }
+}
+
+@keyframes screamerFlash {
+  from { background-color: #0a0000; }
+  to { background-color: #6b0000; }
+}

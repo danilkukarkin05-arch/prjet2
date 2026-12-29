@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сердечные тайны капитана Джека Воробья</title>
+ <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/women.css" />
+</head>
+<body class="page">
+
+  <!-- Ваша фирменная шапка сайта -->
+  <header class="header">
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+        <li class="nav__item"><a href="ship.html" class="nav__link">О корабле</a></li>
+        <li class="nav__item"><a href="adventures.html" class="nav__link">Приключения Джека</a></li>
+        <li class="nav__item"><a href="movies.html" class="nav__link">Фильмы</a></li>
+        <li class="nav__item"><a href="menu.html" class="nav__link">Меню таверны</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="secret-archive">
+    <div class="secret-archive__badge">Секретный судовой журнал ☠</div>
+    <h1 class="secret-archive__title">Женщины, покорившие (и бившие) Джека Воробья</h1>
+    <p class="secret-archive__subtitle">
+      Вы нашли тайную страницу! Здесь собраны самые яркие дамы Карибского моря, которым не посчастливилось связаться с капитаном «Чёрной жемчужины».
+    </p>
+
+    <!-- Интерактивный счётчик пощёчин -->
+    <section class="slap-counter" id="slapBox">
+      <div class="slap-counter__info">
+        <span class="slap-counter__title">Счётчик пощёчин капитана Джека:</span>
+        <span class="slap-counter__number" id="slapCount">4</span>
+      </div>
+      <p class="slap-counter__quote" id="slapQuote">«Я, должно быть, это заслужил...»</p>
+      <div class="slap-counter__actions">
+        <button type="button" class="slap-counter__btn" id="slapBtn">Отвесить пощёчину 👋</button>
+        <button type="button" class="slap-counter__reset" id="slapReset">Сбросить</button>
+      </div>
+    </section>
+
+    <section class="cards-grid">
+      <!-- Карточка 1 -->
+      <article class="lady-card">
+        <div class="lady-card__photo-box">
+          <img src="../images/angelica.jpg" alt="Анжелика Тич" class="lady-card__img">
+        </div>
+        <div class="lady-card__body">
+          <div class="lady-card__header">
+            <h2 class="lady-card__name">Анжелика Тич</h2>
+            <span class="lady-card__status">Главная любовь и аферистка</span>
+          </div>
+          <p class="lady-card__desc">
+            Дочь Чёрной Бороды, с которой у Джека был бурный роман в Севилье. Выдавала себя за него, затащила на корабль отца, но сама в итоге оказалась обманутой у Источника молодости.
+          </p>
+          <div class="lady-card__verdict">
+            <span class="lady-card__label">Итог встречи:</span>
+            <span class="lady-card__result">Высажена на необитаемый остров с пистолетом</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 2 -->
+      <article class="lady-card">
+        <div class="lady-card__photo-box">
+          <img src="../images/elizabeth.jpg" alt="Элизабет Суонн" class="lady-card__img">
+        </div>
+        <div class="lady-card__body">
+          <div class="lady-card__header">
+            <h2 class="lady-card__name">Элизабет Суонн</h2>
+            <span class="lady-card__status">Королева пиратов</span>
+          </div>
+          <p class="lady-card__desc">
+            Началось всё со спасения в Порт-Ройале и совместной пьянки у костра с ромом, а закончилось страстным поцелуем... сразу после которого Элизабет приковала Джека к мачте перед атакой Кракена.
+          </p>
+          <div class="lady-card__verdict">
+            <span class="lady-card__label">Итог встречи:</span>
+            <span class="lady-card__result">Съеден Кракеном, но позже спасён</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 3 -->
+      <article class="lady-card">
+        <div class="lady-card__photo-box">
+          <img src="../images/jazel.jpg" alt="Скарлетт" class="lady-card__img">
+        </div>
+        <div class="lady-card__body">
+          <div class="lady-card__header">
+            <h2 class="lady-card__name">Скарлетт</h2>
+            <span class="lady-card__status">Красотка с Тортуги</span>
+          </div>
+          <p class="lady-card__desc">
+            Обаятельная жительница Тортуги, которой Джек обещал подарить обручальное кольцо, но внезапно исчез в плавание, оставив её в ярости.
+          </p>
+          <div class="lady-card__verdict">
+            <span class="lady-card__label">Итог встречи:</span>
+            <span class="lady-card__result">Звонкая пощёчина при первой встрече</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 4 -->
+      <article class="lady-card">
+        <div class="lady-card__photo-box">
+          <img src="../images/scarlett.jpg" alt="Жизель" class="lady-card__img">
+        </div>
+        <div class="lady-card__body">
+          <div class="lady-card__header">
+            <h2 class="lady-card__name">Жизель</h2>
+            <span class="lady-card__status">Подруга Скарлетт с Тортуги</span>
+          </div>
+          <p class="lady-card__desc">
+            Не подозревала, что Джек одновременно ухаживал и за ней, и за её лучшей подругой Скарлетт. Правда вскрылась самым громким образом прямо на пристани.
+          </p>
+          <div class="lady-card__verdict">
+            <span class="lady-card__label">Итог встречи:</span>
+            <span class="lady-card__result">Ещё одна звонкая пощёчина</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 5 -->
+      <article class="lady-card">
+        <div class="lady-card__photo-box">
+          <img src="../images/tia-dalma.jpg" alt="Тиа Дальма" class="lady-card__img">
+        </div>
+        <div class="lady-card__body">
+          <div class="lady-card__header">
+            <h2 class="lady-card__name">Тиа Дальма (Калипсо)</h2>
+            <span class="lady-card__status">Морская богиня и колдунья</span>
+          </div>
+          <p class="lady-card__desc">
+            Загадочная прорицательница, подарившая Джеку его волшебный компас. Между ними явно пробегала искра, полная намёков на старые долги и тайные сделки.
+          </p>
+          <div class="lady-card__verdict">
+            <span class="lady-card__label">Итог встречи:</span>
+            <span class="lady-card__result">Волшебный компас и воскрешение</span>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="lady-card">
+        <div class="lady-card__photo-box">
+          <img src="../images/anamaria.jpg" alt="Анна-Мария" class="lady-card__img">
+        </div>
+        <div class="lady-card__body">
+          <div class="lady-card__header">
+            <h2 class="lady-card__name">Анна-Мария</h2>
+            <span class="lady-card__status">Лихая контрабандистка</span>
+          </div>
+          <p class="lady-card__desc">
+            Бывшая подруга Джека, у которой он «одолжил» её любимый бриг — и благополучно утопил его в бухте.
+          </p>
+          <div class="lady-card__verdict">
+            <span class="lady-card__label">Итог встречи:</span>
+            <span class="lady-card__result">Удар по лицу и новый корабль «Перехватчик»</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="secret-archive__footer">
+      <a href="menu.html" class="back-btn">Вернуться в таверну «Чёрная жемчужина»</a>
+    </div>
+  </main>
+
+  <script>
+    const slapBox = document.getElementById('slapBox');
+    const slapCount = document.getElementById('slapCount');
+    const slapQuote = document.getElementById('slapQuote');
+    const slapBtn = document.getElementById('slapBtn');
+    const slapReset = document.getElementById('slapReset');
+
+    let count = 4;
+
+    const jackQuotes = [
+      '«Я, должно быть, это заслужил...»',
+      '«Смекаешь? Это была не моя вина!»',
+      '«Ай! Пожалуй, пора возвращаться на корабль...»',
+      '«За что?! Я ведь даже не успел ничего украсть!»',
+      '«Где мой ром?! После такого мне срочно нужно выпить!»',
+      '«Капитан! Капитан Джек Воробей, вообще-то!»'
+    ];
+
+    function playSlapSound() {
+      try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(320, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(60, audioCtx.currentTime + 0.14);
+
+        gain.gain.setValueAtTime(0.35, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.14);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.14);
+      } catch (e) {}
+    }
+
+    slapBtn.addEventListener('click', function () {
+      count += 1;
+      slapCount.textContent = count;
+
+      const randomQuote = jackQuotes[Math.floor(Math.random() * jackQuotes.length)];
+      slapQuote.textContent = randomQuote;
+
+      playSlapSound();
+
+      slapBox.classList.remove('slap-counter--hit');
+      void slapBox.offsetWidth;
+      slapBox.classList.add('slap-counter--hit');
+    });
+
+    slapReset.addEventListener('click', function () {
+      count = 0;
+      slapCount.textContent = count;
+      slapQuote.textContent = '«Ни одной пощёчины! Сегодня явно мой удачный день!»';
+    });
+  </script>
+
+</body>
+</html>
